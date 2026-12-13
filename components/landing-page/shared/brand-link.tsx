@@ -1,8 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
+import { cn } from "@/lib/utils";
 import { LANDING_COPY } from "./landing-copy";
 
-export function BrandLink() {
+export function BrandLink({ compact = false }: { compact?: boolean }) {
+  const imageClass = cn("h-auto max-w-full", compact ? "w-32" : "w-40");
+
   return (
     <Link
       href="/"
@@ -11,16 +14,16 @@ export function BrandLink() {
       <Image
         src="/logo-light.svg"
         alt={LANDING_COPY.brand}
-        width={4445}
-        height={1050}
-        className="h-auto w-44 max-w-full [display:var(--logo-light-display)]"
+        width={1915}
+        height={450}
+        className={cn(imageClass, "[display:var(--logo-light-display)]")}
       />
       <Image
         src="/logo-dark.svg"
         alt={LANDING_COPY.brand}
-        width={4445}
-        height={1050}
-        className="h-auto w-44 max-w-full [display:var(--logo-dark-display)]"
+        width={1981}
+        height={450}
+        className={cn(imageClass, "[display:var(--logo-dark-display)]")}
       />
     </Link>
   );

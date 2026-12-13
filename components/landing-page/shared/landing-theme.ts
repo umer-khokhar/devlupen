@@ -1,5 +1,5 @@
 export const LANDING_THEME = [
-  "flex flex-1 flex-col bg-(--bg) text-(--text) [font-family:var(--body-font)]",
+  "flex flex-1 flex-col bg-(--bg) text-(--text)",
   "[color-scheme:light_dark] data-[theme=light]:scheme-light data-[theme=dark]:scheme-dark",
   "[&_:is(section,main,footer)]:scroll-mt-24 [--moon-display:block] [--sun-display:none]",
   "data-[theme=dark]:[--moon-display:none] data-[theme=dark]:[--sun-display:block]",
@@ -18,8 +18,7 @@ export const LANDING_THEME = [
   "[--accent-line:light-dark(#ffd9c7,rgba(255,88,12,0.32))]",
   "[--button-bg:light-dark(#111318,#f4f2ee)] [--button-text:light-dark(#ffffff,#111318)]",
   "[--code-bg:light-dark(#0f1115,#101216)] [--code-text:#e6edf3] [--code-line:#30343c] [--code-muted:#a0a6b2]",
-  "[--heading-font:var(--landing-rubik),system-ui,sans-serif] [--body-font:var(--landing-inter),system-ui,sans-serif]",
-  "[--mono-font:var(--landing-jetbrains),ui-monospace,monospace]",
+  "[--heading-font:var(--font-sans)] [--mono-font:var(--font-mono)]",
   "[--content-width:76rem] [--gutter:clamp(1rem,4vw,2rem)] [--radius-small:0.75rem] [--radius-card:1.5rem] [--radius-pill:999px]",
   "[--section-space:clamp(4.5rem,8vw,7.5rem)] [--editorial-title:clamp(2.25rem,3vw,2.5rem)]",
   "[--soft-shadow:0_8px_32px_rgba(17,19,24,0.08)] [--control-size:2.75rem]",

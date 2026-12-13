@@ -12,7 +12,6 @@ import { EngineeringLoopSection } from "@/components/landing-page/learning-loop/
 import { ModulesSection } from "@/components/landing-page/modules/modules-section";
 import { SpecExampleSection } from "@/components/landing-page/spec-example/spec-example-section";
 import { LANDING_COPY } from "@/components/landing-page/shared/landing-copy";
-import { LANDING_FONT_CLASSES } from "@/components/landing-page/shared/fonts";
 import { LANDING_THEME } from "@/components/landing-page/shared/landing-theme";
 
 export const metadata: Metadata = {
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <div data-devlupen-landing className={`${LANDING_FONT_CLASSES} ${LANDING_THEME}`}>
+    <div data-devlupen-landing className={LANDING_THEME}>
       <Header />
       <main id="main-content" tabIndex={-1} className="flex-1">
         <HeroSection />

@@ -7,6 +7,9 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-accent: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
   --color-border: var(--color-neutral-200);
   --color-ring: var(--color-neutral-500);
   --color-background: var(--color-white);
@@ -19,9 +22,6 @@
   }
   body:not(:has([data-fumadocs])) {
     @apply bg-background text-foreground;
-  }
-  body:has([data-fumadocs]) {
-    font-family: var(--font-geist-sans), var(--font-sans);
   }
   html {
     @apply font-sans;

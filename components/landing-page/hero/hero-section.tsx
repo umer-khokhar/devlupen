@@ -19,7 +19,7 @@ export function HeroSection() {
         className="text-[clamp(2.35rem,5.5vw,4.5rem)] leading-[1.05] font-semibold tracking-[-0.03em] [font-family:var(--heading-font)]"
       >
         <MotionReveal as="span" step={1} className="block text-balance">{HERO_COPY.headline}</MotionReveal>{" "}
-        <TypingAnimation className="block text-balance text-(--accent-text)">{HERO_COPY.accentHeadline}</TypingAnimation>
+        <TypingAnimation className="block font-accent font-medium text-balance text-(--accent-text)">{HERO_COPY.accentHeadline}</TypingAnimation>
       </h1>
       <MotionReveal step={3} className="mt-8 max-w-[58ch]">
         <p className="text-base leading-relaxed text-pretty text-(--muted) min-[900px]:text-lg">

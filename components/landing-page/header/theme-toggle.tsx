@@ -14,7 +14,7 @@ export function ThemeToggle() {
       type="button"
       onClick={toggleTheme}
       aria-label={HEADER_COPY.toggleTheme}
-      className="grid size-(--control-size) shrink-0 cursor-pointer place-items-center rounded-(--radius-pill) border border-(--line) text-(--muted) hover:bg-(--surface-2) hover:text-(--text)"
+      className="grid size-(--control-size) shrink-0 cursor-pointer place-items-center rounded-(--radius-pill) bg-(--surface-2) text-(--muted) hover:bg-(--line) hover:text-(--text) motion-safe:transition-colors min-[900px]:size-9"
     >
       <Moon size={17} aria-hidden="true" className="[display:var(--moon-display)]" />
       <Sun size={17} aria-hidden="true" className="[display:var(--sun-display)]" />

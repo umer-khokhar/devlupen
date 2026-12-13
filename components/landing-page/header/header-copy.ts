@@ -1,11 +1,8 @@
-import { ABOUT_HREF, MODULES_HREF } from "../shared/landing-copy";
+import { BookOpen, ListTree } from "lucide-react";
+import { ABOUT_HREF, LANDING_COPY, MODULES_HREF } from "../shared/landing-copy";
 
-type NavItem = { label: string; href: string };
-
-const NAV_LINKS: readonly NavItem[] = [
-  { label: "Learning Path", href: MODULES_HREF },
-  { label: "About", href: ABOUT_HREF },
-];
+const learningPath = { label: "Learning Path", href: MODULES_HREF };
+const about = { label: "About", href: ABOUT_HREF };
 
 export const HEADER_COPY = {
   navigation: "Main navigation",
@@ -13,5 +10,20 @@ export const HEADER_COPY = {
   openMenu: "Open menu",
   closeMenu: "Close menu",
   toggleTheme: "Toggle theme",
-  links: NAV_LINKS,
+  learningPath,
+  about,
+  learningLinks: [
+    {
+      ...learningPath,
+      description: "Browse the planned topics",
+      icon: ListTree,
+    },
+    {
+      label: "Lesson preview",
+      href: LANDING_COPY.startLearningHref,
+      description: "Try an interactive example",
+      icon: BookOpen,
+    },
+  ],
+  links: [learningPath, about],
 } as const;

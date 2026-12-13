@@ -32,7 +32,7 @@ export function MobileDrawer({ children }: MobileDrawerProps) {
           drawer.current?.showModal();
           setIsOpen(true);
         }}
-        className="grid size-(--control-size) cursor-pointer place-items-center rounded-(--radius-pill) border border-(--line) hover:bg-(--surface-2)"
+        className="grid size-(--control-size) cursor-pointer place-items-center rounded-(--radius-pill) bg-(--surface-2) hover:bg-(--line) motion-safe:transition-colors"
       >
         <Menu size={19} aria-hidden="true" />
       </button>
@@ -69,7 +69,7 @@ export function MobileDrawer({ children }: MobileDrawerProps) {
               type="button"
               aria-label={HEADER_COPY.closeMenu}
               onClick={() => drawer.current?.close()}
-              className="grid size-(--control-size) cursor-pointer place-items-center rounded-(--radius-pill) border border-(--line) hover:bg-(--surface-2)"
+              className="grid size-(--control-size) cursor-pointer place-items-center rounded-(--radius-pill) bg-(--surface-2) hover:bg-(--line) motion-safe:transition-colors"
             >
               <X size={19} aria-hidden="true" />
             </button>
