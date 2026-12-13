@@ -4,18 +4,24 @@ import { LANDING_COPY } from "./landing-copy";
 
 export function BrandLink() {
   return (
-    <Link href="/" className="inline-flex w-fit items-center gap-2.5 rounded-(--radius-small)">
+    <Link
+      href="/"
+      className="inline-flex min-h-(--control-size) w-fit min-w-0 max-w-full items-center rounded-(--radius-small)"
+    >
       <Image
-        src="/Orange%20Wolf%20Profile%20Icon.png"
-        alt=""
-        aria-hidden="true"
-        width={36}
-        height={36}
-        className="size-9 shrink-0 rounded-[28%]"
+        src="/logo-light.svg"
+        alt={LANDING_COPY.brand}
+        width={4445}
+        height={1050}
+        className="h-auto w-44 max-w-full [display:var(--logo-light-display)]"
       />
-      <span className="text-xl font-semibold tracking-tight [font-family:var(--heading-font)]">
-        {LANDING_COPY.brand}
-      </span>
+      <Image
+        src="/logo-dark.svg"
+        alt={LANDING_COPY.brand}
+        width={4445}
+        height={1050}
+        className="h-auto w-44 max-w-full [display:var(--logo-dark-display)]"
+      />
     </Link>
   );
 }
