@@ -4,7 +4,7 @@ import { MotionReveal } from "../shared/motion-reveal";
 
 export function LessonPreviewSection() {
   return (
-    <section id="lesson-preview" aria-labelledby="lesson-preview-heading" className="overflow-hidden pb-10 [--preview-art-width:min(46vw,41rem)] [--preview-body-height:26rem] min-[900px]:pb-16 min-[900px]:[--preview-body-height:clamp(26rem,34vw,29rem)]">
+    <section id="lesson-preview" aria-labelledby="lesson-preview-heading" className="overflow-hidden pb-10 min-[900px]:pb-16 min-[900px]:[--preview-body-height:var(--preview-body-height-desktop)]">
       <div className="relative isolate mx-auto w-full max-w-(--content-width) px-(--gutter) pt-8 pb-8 min-[900px]:pt-14 min-[900px]:pb-12">
         <h2 id="lesson-preview-heading" className="sr-only">See how a lesson works</h2>
         <LessonPreviewArt />

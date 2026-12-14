@@ -1,0 +1,47 @@
+---
+title: Copying Primitive Values
+description: Trace two variables and explain why reassigning one leaves the other unchanged.
+order: 1
+status: draft
+outcomes:
+  - Predict the output when a copied number is followed by reassignment.
+  - Explain why the two variables can hold different numbers.
+---
+
+## Follow the assignments
+
+Read the three assignments before checking the output. What number does each variable hold at the end?
+
+```js title="copying-a-number.js"
+let original = 3;
+let copy = original;
+copy = 8;
+
+console.log(original); // 3
+console.log(copy); // 8
+```
+
+The second assignment reads the number held by `original` and assigns that number to `copy`. At that point, both variables hold `3`.
+
+The third assignment changes `copy` to `8`. It does not assign anything to `original`, which still holds `3`.
+
+<Callout title="A value, not a link">
+  Assigning a number from another variable does not create a live link between the variables.
+</Callout>
+
+## Trace the result
+
+<Mermaid id="primitive-copy" />
+
+Both variables initially hold the number `3`. After `copy = 8`, `original` still holds `3` and `copy` holds `8`. The diagram shows the values before and after reassignment, not physical memory locations.
+
+## Explain it in your own words
+
+If the last assignment were `copy = 12`, what would the two `console.log` calls print? Explain which assignment would need to change for `original` to hold a different number.
+
+## Recap
+
+- Assigning a number reads a value at that moment.
+- Reassigning the receiving variable does not reassign the source variable.
+
+This sample checks the lesson rendering pipeline. Interactive practice and completion controls will be added in later build steps.

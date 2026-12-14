@@ -8,7 +8,7 @@ import { ThemeToggle } from "./theme-toggle";
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-40 bg-(--bg)">
+    <header className="sticky top-0 z-40 border-b border-(--line) bg-(--bg)">
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-4 focus:z-10 focus:rounded-(--radius-small) focus:bg-(--surface) focus:px-4 focus:py-2"

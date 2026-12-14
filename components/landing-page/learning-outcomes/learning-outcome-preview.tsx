@@ -16,8 +16,8 @@ export function LearningOutcomePreview({ outcome }: LearningOutcomePreviewProps)
             {LEARNING_OUTCOMES_COPY.previewLabel}
           </span>
       }>
-        <div className="grid min-h-92 grid-rows-[auto_1fr] rounded-2xl border border-(--line) bg-(--surface) text-left min-[900px]:min-h-[27rem] min-[900px]:grid-cols-[12rem_minmax(0,1fr)] min-[900px]:grid-rows-[1fr]">
-          <div className="min-w-0 rounded-t-[calc(1rem-1px)] border-b border-(--line) bg-(--surface-2) px-4 py-3 min-[900px]:rounded-tr-none min-[900px]:rounded-bl-[calc(1rem-1px)] min-[900px]:border-r min-[900px]:border-b-0 min-[900px]:p-4">
+        <div className="grid min-h-92 grid-rows-[auto_1fr] overflow-hidden rounded-(--radius-small) border border-(--line) bg-(--surface) text-left min-[900px]:min-h-108 min-[900px]:grid-cols-(--preview-columns) min-[900px]:grid-rows-1">
+          <div className="min-w-0 border-b border-(--line) bg-(--surface-2) px-4 py-3 min-[900px]:border-r min-[900px]:border-b-0 min-[900px]:p-4">
             <p className="flex items-center gap-2 text-xs font-medium text-(--muted)">
               <Icon size={15} aria-hidden="true" className="shrink-0 text-(--accent-text)" />
               {outcome.tab}
@@ -34,7 +34,7 @@ export function LearningOutcomePreview({ outcome }: LearningOutcomePreviewProps)
             </ol>
           </div>
           <div className="min-w-0 p-5 min-[900px]:px-9 min-[900px]:py-7">
-            <h3 className="text-[clamp(1.5rem,3vw,2rem)] leading-[1.12] font-semibold tracking-[-0.025em] text-balance [font-family:var(--heading-font)]">
+            <h3 className="text-2xl leading-tight font-semibold tracking-tight text-balance [font-family:var(--heading-font)] min-[900px]:text-3xl">
               {outcome.title}
             </h3>
             <div className="mt-5 min-w-0 rounded-(--radius-small) bg-(--code-bg) p-3 text-(--code-text) min-[900px]:p-5">
@@ -42,14 +42,14 @@ export function LearningOutcomePreview({ outcome }: LearningOutcomePreviewProps)
                 <FileCode size={15} aria-hidden="true" className="shrink-0" />
                 <span className="wrap-anywhere">{outcome.file}</span>
               </div>
-              <pre className="text-xs leading-relaxed wrap-anywhere whitespace-pre-wrap [font-family:var(--mono-font)] min-[900px]:text-[0.8125rem]">
+              <pre className="text-xs leading-relaxed wrap-anywhere whitespace-pre-wrap [font-family:var(--mono-font)] min-[900px]:text-sm">
                 <code>{outcome.example}</code>
               </pre>
             </div>
           </div>
         </div>
       </TerminalFrame>
-      <figcaption className="mx-auto mt-5 max-w-[65ch] text-center text-base leading-relaxed text-balance text-(--muted) min-[900px]:mt-6 min-[900px]:text-lg">
+      <figcaption className="mx-auto mt-5 max-w-prose text-center text-base leading-relaxed text-balance text-(--muted) min-[900px]:mt-6 min-[900px]:text-lg">
         {outcome.label}
       </figcaption>
     </figure>

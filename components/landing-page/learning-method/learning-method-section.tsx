@@ -10,9 +10,9 @@ export function LearningMethodSection() {
       <MotionReveal className="grid gap-5 min-[900px]:grid-cols-2 min-[900px]:items-end min-[900px]:gap-(--feature-gap)">
         <div>
           <EditorialLabel label={copy.label} />
-          <h2 id="learning-method-heading" className="max-w-[18ch] text-(length:--editorial-title) leading-[1.1] font-medium tracking-tight [font-family:var(--heading-font)]">{copy.heading}</h2>
+          <h2 id="learning-method-heading" className="max-w-sm text-(length:--editorial-title) leading-tight font-semibold tracking-tight [font-family:var(--heading-font)]">{copy.heading}</h2>
         </div>
-        <p className="max-w-[52ch] text-lg leading-relaxed text-(--muted)">{copy.description}</p>
+        <p className="max-w-lg text-lg leading-relaxed text-(--muted)">{copy.description}</p>
       </MotionReveal>
       <ol className="mt-12 grid gap-9 min-[900px]:grid-cols-3 min-[900px]:gap-8">
         {copy.steps.map(({ number, icon: Icon, title, description, from, to, ...step }) => (

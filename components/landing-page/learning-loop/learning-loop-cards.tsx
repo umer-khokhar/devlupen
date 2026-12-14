@@ -4,16 +4,16 @@ export function LearningLoopCards() {
   return (
     <ol
       role="list"
-      className="mx-auto mt-4 grid max-w-[64rem] gap-3 min-[900px]:mt-5 min-[900px]:grid-cols-4 min-[900px]:gap-4"
+      className="mx-auto mt-4 grid max-w-5xl gap-3 min-[900px]:mt-5 min-[900px]:grid-cols-4 min-[900px]:gap-4"
     >
       {LEARNING_LOOP_COPY.steps.map(({ number, label, icon: Icon, description, takeaway }) => (
         <li
           key={number}
-          className="flex min-w-0 flex-col rounded-[1.25rem] border border-(--line) bg-transparent p-5"
+          className="flex min-w-0 flex-col rounded-xl border border-(--line) bg-(--surface) p-5"
         >
           <span
             aria-hidden="true"
-            className="grid size-10 place-items-center rounded-[0.625rem] border border-(--line) bg-(--surface-2) text-(--text) shadow-[inset_0_1px_0_var(--surface),0_2px_0_var(--line)]"
+            className="grid size-10 place-items-center rounded-lg border border-(--line) bg-(--surface-2) text-(--text)"
           >
             <Icon size={19} />
           </span>

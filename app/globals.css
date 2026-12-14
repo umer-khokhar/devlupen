@@ -10,10 +10,122 @@
   --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
   --font-accent: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
-  --color-border: var(--color-neutral-200);
+  --color-border: var(--lesson-border, var(--color-neutral-200));
   --color-ring: var(--color-neutral-500);
-  --color-background: var(--color-white);
+  --color-background: var(--lesson-surface, var(--color-white));
   --color-foreground: var(--color-neutral-950);
+  --color-surface: var(--lesson-surface);
+  --color-surface-secondary: var(--lesson-surface-secondary);
+  --color-border-strong: var(--lesson-border-strong);
+  --color-text-primary: var(--lesson-text-primary);
+  --color-text-secondary: var(--lesson-text-secondary);
+  --color-text-muted: var(--lesson-text-muted);
+  --color-accent-text: var(--lesson-accent-text);
+  --color-button: var(--lesson-button);
+  --color-button-foreground: var(--lesson-button-foreground);
+  --color-info: var(--lesson-info);
+  --color-info-muted: var(--lesson-info-muted);
+  --color-info-foreground: var(--lesson-info-foreground);
+}
+
+@layer base {
+  [data-devlupen-curriculum] {
+    --lesson-logo-light: block;
+    --lesson-logo-dark: none;
+    --lesson-shell: #f3f4f5;
+    --lesson-surface: #ffffff;
+    --lesson-surface-secondary: #f7f8fa;
+    --lesson-border: #e5e7eb;
+    --lesson-border-strong: #d1d5db;
+    --lesson-text-primary: #111318;
+    --lesson-text-secondary: #5b6270;
+    --lesson-text-muted: #6b7280;
+    --lesson-accent-text: #c2410c;
+    --lesson-accent-muted: #fff1ea;
+    --lesson-button: #111318;
+    --lesson-button-foreground: #ffffff;
+    --lesson-info: #0284c7;
+    --lesson-info-muted: #f0f9ff;
+    --lesson-info-foreground: #0369a1;
+    --color-background: var(--lesson-surface);
+    --color-border: var(--lesson-border);
+    --color-fd-background: var(--lesson-surface);
+    --color-fd-foreground: var(--lesson-text-primary);
+    --color-fd-primary: var(--lesson-accent-text);
+    --color-fd-primary-foreground: var(--lesson-surface);
+    --color-fd-muted: var(--lesson-surface-secondary);
+    --color-fd-muted-foreground: var(--lesson-text-secondary);
+    --color-fd-popover: var(--lesson-surface);
+    --color-fd-popover-foreground: var(--lesson-text-primary);
+    --color-fd-card: var(--lesson-surface);
+    --color-fd-card-foreground: var(--lesson-text-primary);
+    --color-fd-border: var(--lesson-border);
+    --color-fd-secondary: var(--lesson-surface-secondary);
+    --color-fd-secondary-foreground: var(--lesson-text-primary);
+    --color-fd-accent: var(--lesson-accent-muted);
+    --color-fd-accent-foreground: var(--lesson-accent-text);
+    --color-fd-ring: var(--lesson-accent-text);
+  }
+
+  .dark [data-devlupen-curriculum] {
+    --lesson-logo-light: none;
+    --lesson-logo-dark: block;
+    --lesson-shell: #111316;
+    --lesson-surface: #0b0c0f;
+    --lesson-surface-secondary: #1b1e23;
+    --lesson-border: #2a2d33;
+    --lesson-border-strong: #454b55;
+    --lesson-text-primary: #f4f2ee;
+    --lesson-text-secondary: #a0a6b2;
+    --lesson-text-muted: #a0a6b2;
+    --lesson-accent-text: #ff7a33;
+    --lesson-accent-muted: #2a1c16;
+    --lesson-button: #f4f2ee;
+    --lesson-button-foreground: #111318;
+    --lesson-info: #38bdf8;
+    --lesson-info-muted: #0c2330;
+    --lesson-info-foreground: #7dd3fc;
+  }
+
+  [data-devlupen-curriculum] :focus-visible {
+    outline: 2px solid var(--lesson-accent-text);
+    outline-offset: 3px;
+  }
+
+  [data-devlupen-curriculum] :is(#nd-sidebar, #nd-sidebar-mobile) {
+    --color-fd-muted: var(--lesson-surface-secondary);
+    --color-fd-secondary: var(--lesson-surface-secondary);
+    --color-fd-muted-foreground: var(--lesson-text-secondary);
+    --color-fd-primary: var(--lesson-text-primary);
+    --color-fd-accent: var(--lesson-surface-secondary);
+    --color-fd-accent-foreground: var(--lesson-text-primary);
+  }
+}
+
+@theme {
+  --lesson-header-height: --spacing(14);
+  --lesson-sidebar-width: --spacing(67);
+  --lesson-rail-width: --spacing(67);
+  --lesson-reading-width: calc(65ch + --spacing(24));
+  --lesson-grid-columns: minmax(0, 1fr);
+  --lesson-grid-columns-desktop: var(--lesson-sidebar-width) minmax(0, 1fr) 0px;
+  --lesson-grid-columns-wide: var(--lesson-sidebar-width) minmax(0, 1fr) var(--lesson-rail-width);
+  --lesson-grid-rows: var(--lesson-header-height) auto 1fr;
+  --lesson-grid-areas: "header" "toc-popover" "main";
+  --lesson-grid-areas-desktop: "header header header" "sidebar toc-popover toc" "sidebar main toc";
+  --hero-title: clamp(2.35rem, 5.5vw, 4.5rem);
+  --loop-node-width: clamp(12.25rem, 22vw, 14.5rem);
+  --preview-columns: 12rem minmax(0, 1fr);
+  --preview-art-width: min(46vw, 41rem);
+  --preview-body-height: 26rem;
+  --preview-body-height-desktop: clamp(26rem, 34vw, 29rem);
+  --animate-loop-tracer: devlupen-clockwise 8s linear infinite;
+
+  @keyframes devlupen-clockwise {
+    to {
+      stroke-dashoffset: -1;
+    }
+  }
 }
 
 @layer base {

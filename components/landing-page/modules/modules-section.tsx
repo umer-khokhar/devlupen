@@ -13,9 +13,9 @@ export function ModulesSection() {
       <div className="mx-auto grid max-w-(--content-width) gap-12 px-(--gutter) py-(--section-space) min-[900px]:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] min-[900px]:gap-(--feature-gap)">
         <MotionReveal>
           <EditorialLabel label={copy.label} />
-          <h2 id="modules-heading" className="max-w-[16ch] text-(length:--editorial-title) leading-[1.12] font-medium tracking-tight [font-family:var(--heading-font)]">{copy.heading}</h2>
-          <p className="mt-6 max-w-[40ch] text-lg leading-relaxed text-(--muted)">{copy.pathIntro}</p>
-          <p className="mt-6 max-w-[45ch] text-sm leading-relaxed text-(--muted)">{copy.pathNote}</p>
+          <h2 id="modules-heading" className="max-w-xs text-(length:--editorial-title) leading-tight font-semibold tracking-tight [font-family:var(--heading-font)]">{copy.heading}</h2>
+          <p className="mt-6 max-w-sm text-lg leading-relaxed text-(--muted)">{copy.pathIntro}</p>
+          <p className="mt-6 max-w-md text-sm leading-relaxed text-(--muted)">{copy.pathNote}</p>
         </MotionReveal>
         <div className="min-w-0">
           <ol className="grid">
@@ -26,7 +26,7 @@ export function ModulesSection() {
                   <MotionReveal>
                     <span className="text-xs text-(--muted)">{stage.status}</span>
                     <h3 className="mt-2 text-xl leading-snug font-medium tracking-tight [font-family:var(--heading-font)]">{stage.title}</h3>
-                    <p className="mt-3 max-w-[52ch] leading-relaxed text-(--muted)">{stage.description}</p>
+                    <p className="mt-3 max-w-lg leading-relaxed text-(--muted)">{stage.description}</p>
                     <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-xs text-(--muted)">{stage.topics.map(topic => <li key={topic} className="border-b border-(--line) pb-1">{topic}</li>)}</ul>
                     {stage.href && <Link href={stage.href} className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-sm text-sm font-medium text-(--accent-text) hover:underline">{copy.previewAction}<ArrowRight size={16} aria-hidden="true" /></Link>}
                   </MotionReveal>

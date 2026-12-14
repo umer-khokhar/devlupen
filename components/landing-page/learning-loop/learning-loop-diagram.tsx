@@ -5,7 +5,7 @@ import { LoopRoute } from "./loop-route";
 
 export function LearningLoopDiagram() {
   return (
-    <div className="mx-auto mt-[clamp(1.75rem,4vw,2.75rem)] max-w-5xl p-[clamp(1rem,4vw,2.5rem)] min-[900px]:py-5">
+    <div className="mx-auto mt-8 max-w-5xl p-4 sm:p-10 min-[900px]:py-5">
       <div className="relative mx-auto max-w-lg pe-(--loop-route) [--loop-gap:1.75rem] [--loop-route:2rem] min-[900px]:min-h-92 min-[900px]:max-w-none min-[900px]:pe-0 min-[900px]:[--orbit-block:18%] min-[900px]:[--orbit-inline:14%]">
         <LearningLoopOrbit />
         <LoopRoute />
@@ -13,7 +13,7 @@ export function LearningLoopDiagram() {
           {LEARNING_LOOP_COPY.steps.map(({ number, label, icon: Icon }, index) => (
             <li
               key={number}
-              className="relative grid min-w-0 grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2.5 rounded-(--radius-small) border border-(--line) bg-[linear-gradient(125deg,var(--surface),color-mix(in_srgb,var(--surface)_82%,var(--surface-2)))] p-3 shadow-(--soft-shadow) min-[900px]:absolute min-[900px]:z-1 min-[900px]:w-[clamp(12.25rem,22vw,14.5rem)] min-[900px]:-translate-1/2 min-[900px]:gap-2 min-[900px]:nth-1:top-(--orbit-block) min-[900px]:nth-1:left-1/2 min-[900px]:nth-2:top-1/2 min-[900px]:nth-2:left-[calc(100%-var(--orbit-inline))] min-[900px]:nth-3:top-[calc(100%-var(--orbit-block))] min-[900px]:nth-3:left-1/2 min-[900px]:nth-4:top-1/2 min-[900px]:nth-4:left-(--orbit-inline)"
+              className="relative grid min-w-0 grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2.5 rounded-(--radius-small) border border-(--line) bg-(--surface) p-3 min-[900px]:absolute min-[900px]:z-1 min-[900px]:w-(--loop-node-width) min-[900px]:-translate-1/2 min-[900px]:gap-2 min-[900px]:nth-1:top-(--orbit-block) min-[900px]:nth-1:left-1/2 min-[900px]:nth-2:top-1/2 min-[900px]:nth-2:left-[calc(100%-var(--orbit-inline))] min-[900px]:nth-3:top-[calc(100%-var(--orbit-block))] min-[900px]:nth-3:left-1/2 min-[900px]:nth-4:top-1/2 min-[900px]:nth-4:left-(--orbit-inline)"
             >
               <span className="col-start-3 row-start-1 text-xs/none font-medium text-(--accent-text) [font-family:var(--mono-font)]" aria-hidden="true">
                 {number}
@@ -21,7 +21,7 @@ export function LearningLoopDiagram() {
               <span className="col-start-1 row-start-1 grid size-10 place-items-center rounded-(--radius-small) bg-(--accent-tint) text-(--accent-text)" aria-hidden="true">
                 <Icon size={20} />
               </span>
-              <span className="col-start-2 row-start-1 text-base/[1.25] font-medium [font-family:var(--heading-font)] min-[900px]:text-[clamp(0.9375rem,1.45vw,1.0625rem)]">
+              <span className="col-start-2 row-start-1 text-base leading-tight font-medium [font-family:var(--heading-font)]">
                 {label}
               </span>
               {index < LEARNING_LOOP_COPY.steps.length - 1 && (

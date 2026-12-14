@@ -9,7 +9,7 @@ export function Footer() {
         <div className="grid items-start gap-3 border-t border-(--line) py-8 min-[900px]:grid-cols-[minmax(0,1fr)_auto] min-[900px]:items-center min-[900px]:py-10">
           <div className="min-w-0">
             <BrandLink />
-            <p className="mt-3.5 max-w-[52ch] text-sm leading-[1.75] text-pretty text-(--muted)">
+            <p className="mt-3.5 max-w-lg text-sm leading-relaxed text-pretty text-(--muted)">
               {FOOTER_COPY.description}
             </p>
           </div>

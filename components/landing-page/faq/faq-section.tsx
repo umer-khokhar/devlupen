@@ -11,11 +11,11 @@ export function FaqSection() {
       <div>
         <h2
           id="faq-heading"
-          className="text-center text-(length:--editorial-title) leading-[1.1] font-medium tracking-[-0.02em] text-balance [font-family:var(--heading-font)]"
+          className="text-center text-(length:--editorial-title) leading-tight font-semibold tracking-tight text-balance [font-family:var(--heading-font)]"
         >
           {FAQ_HEADING}
         </h2>
-        <div className="mx-auto mt-8 max-w-[39rem]">
+        <div className="mx-auto mt-8 max-w-2xl">
           {FAQ_ITEMS.map(({ question, answer }) => (
             <details
               key={question}

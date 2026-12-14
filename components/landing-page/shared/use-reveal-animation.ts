@@ -16,7 +16,7 @@ export function useRevealAnimation(step: MotionRevealProps["step"] = 0) {
     const element = scope.current;
     if (!element || revealed.current) return;
     const shouldReduce = reduceMotion ?? window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (element.contains(document.activeElement)) {
+    if (shouldReduce || element.contains(document.activeElement)) {
       revealed.current = true;
       return;
     }
@@ -24,8 +24,8 @@ export function useRevealAnimation(step: MotionRevealProps["step"] = 0) {
     // Prepare only after hydration: without JavaScript, server HTML stays visible.
     const originalOpacity = element.style.opacity;
     const originalTransform = element.style.transform;
-    element.style.opacity = shouldReduce ? "0.8" : "0";
-    element.style.transform = shouldReduce ? LANDING_MOTION.restingTransform : LANDING_MOTION.entranceOffset;
+    element.style.opacity = "0";
+    element.style.transform = LANDING_MOTION.entranceOffset;
     element.dataset.motionState = "pending";
 
     let complete = () => {};
@@ -48,8 +48,8 @@ export function useRevealAnimation(step: MotionRevealProps["step"] = 0) {
         opacity: 1,
         transform: LANDING_MOTION.restingTransform,
       }, {
-        duration: shouldReduce ? LANDING_MOTION.reducedDuration : LANDING_MOTION.entranceDuration,
-        delay: shouldReduce ? 0 : LANDING_MOTION.stagger[step],
+        duration: LANDING_MOTION.entranceDuration,
+        delay: LANDING_MOTION.stagger[step],
         ease: LANDING_MOTION.easeOut,
         onComplete: settle,
       });

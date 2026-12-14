@@ -53,7 +53,7 @@ export function LessonTabs({ panels }: LessonTabsProps) {
             tabIndex={active === tab ? 0 : -1}
             onClick={() => setActive(tab)}
             onKeyDown={(event) => handleKey(event, index)}
-            className="min-h-8 cursor-pointer rounded-(--radius-pill) border border-transparent px-1.5 text-xs font-medium text-(--muted) hover:bg-(--surface-2) aria-selected:border-(--line) aria-selected:bg-(--surface-2) aria-selected:text-(--text) aria-selected:hover:bg-(--surface-2) min-[900px]:min-h-9 min-[900px]:px-4 min-[900px]:text-sm"
+            className="min-h-9 cursor-pointer rounded-(--radius-pill) border border-transparent px-1.5 text-xs font-medium text-(--muted) hover:bg-(--surface-2) aria-selected:border-(--line) aria-selected:bg-(--surface-2) aria-selected:text-(--text) aria-selected:hover:bg-(--surface-2) min-[900px]:px-4 min-[900px]:text-sm"
           >
             {label}
           </button>
@@ -67,7 +67,7 @@ export function LessonTabs({ panels }: LessonTabsProps) {
           aria-labelledby={`${id}-tab-${tab}`}
           tabIndex={active === tab ? 0 : -1}
           hidden={active !== tab}
-          className="min-w-0 p-5 focus-visible:outline-offset-[-4px] min-[900px]:px-9 min-[900px]:py-7"
+          className="min-w-0 p-5 focus-visible:-outline-offset-4 min-[900px]:px-9 min-[900px]:py-7"
         >
           {panels[tab]}
         </div>

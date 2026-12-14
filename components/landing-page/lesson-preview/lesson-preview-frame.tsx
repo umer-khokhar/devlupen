@@ -14,8 +14,8 @@ export function LessonPreviewFrame() {
           {LESSON_PREVIEW_COPY.frameLabel}
         </span>
     }>
-      <article className="grid min-h-(--preview-body-height) grid-rows-[auto_1fr] rounded-[1rem] border border-(--line) bg-(--surface) text-left min-[900px]:grid-cols-[12rem_minmax(0,1fr)] min-[900px]:grid-rows-[1fr]">
-        <div className="min-w-0 rounded-t-[calc(1rem-1px)] border-b border-(--line) bg-(--surface-2) px-4 py-3 min-[900px]:rounded-tr-none min-[900px]:rounded-bl-[calc(1rem-1px)] min-[900px]:border-r min-[900px]:border-b-0 min-[900px]:p-4">
+      <article className="grid min-h-(--preview-body-height) grid-rows-[auto_1fr] overflow-hidden rounded-(--radius-small) border border-(--line) bg-(--surface) text-left min-[900px]:grid-cols-(--preview-columns) min-[900px]:grid-rows-1">
+        <div className="min-w-0 border-b border-(--line) bg-(--surface-2) px-4 py-3 min-[900px]:border-r min-[900px]:border-b-0 min-[900px]:p-4">
           <p className="flex items-center gap-2 text-xs font-medium text-(--muted)">
             <BookOpen size={15} aria-hidden="true" className="shrink-0 text-(--accent-text)" />
             {LESSON_PREVIEW_COPY.topicLabel}

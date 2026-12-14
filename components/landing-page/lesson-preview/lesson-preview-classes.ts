@@ -1,1 +1,1 @@
-export const LESSON_TITLE = "text-[clamp(1.5rem,3vw,2rem)] leading-[1.12] font-semibold tracking-[-0.025em] [font-family:var(--heading-font)]";
+export const LESSON_TITLE = "text-2xl leading-tight font-semibold tracking-tight [font-family:var(--heading-font)] min-[900px]:text-3xl";

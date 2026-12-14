@@ -4,7 +4,7 @@ import { LESSON_PREVIEW_COPY } from "./lesson-preview-copy";
 export function ReferenceDiagram() {
   return (
     <figure className="flex min-w-0 flex-col justify-center rounded-(--radius-small) border border-(--line) bg-(--surface-2) p-3 min-[900px]:p-5">
-      <figcaption className="mb-3 text-xs font-medium tracking-[0.08em] text-(--muted) uppercase [font-family:var(--mono-font)]">
+      <figcaption className="mb-3 text-xs font-medium tracking-wider text-(--muted) uppercase [font-family:var(--mono-font)]">
         {LESSON_PREVIEW_COPY.diagramLabel}
       </figcaption>
       <ul className="flex flex-col gap-3 text-xs [font-family:var(--mono-font)]">

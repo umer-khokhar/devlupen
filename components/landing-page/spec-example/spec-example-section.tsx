@@ -18,19 +18,19 @@ export function SpecExampleSection() {
             <EditorialLabel label={copy.label} />
             <h2
               id="ai-era-heading"
-              className="max-w-[22ch] text-(length:--editorial-title) leading-[1.1] font-medium tracking-[-0.025em] text-balance [font-family:var(--heading-font)]"
+              className="max-w-md text-(length:--editorial-title) leading-tight font-semibold tracking-tight text-balance [font-family:var(--heading-font)]"
             >
               {copy.heading}
             </h2>
-            <p className="mt-5 max-w-[48ch] text-base leading-relaxed text-pretty text-(--muted)">{copy.description}</p>
+            <p className="mt-5 max-w-md text-base leading-relaxed text-pretty text-(--muted)">{copy.description}</p>
           </MotionReveal>
           <div className="mt-8 grid gap-5">
             {copy.habits.map((habit) => (
               <div key={habit.title} className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-3">
                 <span aria-hidden="true" className="mt-2.5 size-1 rounded-(--radius-pill) bg-(--accent)" />
                 <div>
-                  <h3 className="text-sm/[1.5] font-medium [font-family:var(--heading-font)]">{habit.title}</h3>
-                  <p className="mt-1 text-[0.8125rem] leading-relaxed text-(--muted)">{habit.body}</p>
+                  <h3 className="text-sm leading-normal font-medium [font-family:var(--heading-font)]">{habit.title}</h3>
+                  <p className="mt-1 text-sm leading-relaxed text-(--muted)">{habit.body}</p>
                 </div>
               </div>
             ))}

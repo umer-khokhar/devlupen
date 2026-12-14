@@ -14,7 +14,7 @@ export function LearningOutcomesSection() {
         <EditorialLabel label={LEARNING_OUTCOMES_COPY.label} />
         <h2
           id="learning-outcomes-heading"
-          className="mx-auto max-w-[24ch] text-4xl leading-[1.1] font-medium tracking-[-0.025em] text-balance [font-family:var(--heading-font)] min-[900px]:text-[clamp(2.25rem,3.35vw,2.75rem)]"
+          className="mx-auto max-w-lg text-(length:--editorial-title) leading-tight font-semibold tracking-tight text-balance [font-family:var(--heading-font)]"
         >
           {LEARNING_OUTCOMES_COPY.heading}
         </h2>

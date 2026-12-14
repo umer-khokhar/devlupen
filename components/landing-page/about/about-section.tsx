@@ -6,12 +6,12 @@ export function AboutSection() {
     <section
       id={ABOUT_ID}
       aria-labelledby="about-heading"
-      className="mx-auto w-full max-w-(--content-width) scroll-mt-6 px-(--gutter) pt-[calc(var(--section-space)/2)] pb-(--section-space)"
+      className="mx-auto w-full max-w-(--content-width) scroll-mt-6 px-(--gutter) pt-6 pb-(--section-space) min-[900px]:pt-12"
     >
-      <div className="mx-auto max-w-[65ch]">
+      <div className="mx-auto max-w-prose">
         <h2
           id="about-heading"
-          className="text-(length:--editorial-title) leading-[1.1] font-medium tracking-[-0.02em] text-balance [font-family:var(--heading-font)]"
+          className="text-(length:--editorial-title) leading-tight font-semibold tracking-tight text-balance [font-family:var(--heading-font)]"
         >
           {ABOUT_COPY.heading}
         </h2>

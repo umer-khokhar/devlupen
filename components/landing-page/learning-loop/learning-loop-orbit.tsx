@@ -17,7 +17,7 @@ export function LearningLoopOrbit() {
           <circle cx="140" cy="40" r="3" fill="currentColor" />
           <circle cx="40" cy="140" r="3" fill="currentColor" />
         </svg>
-        <span className="relative isolate grid aspect-square w-20 place-items-center text-(--accent-text) before:absolute before:inset-0 before:-z-1 before:translate-y-1.5 before:-rotate-15 before:rounded-[1.375rem] before:border before:border-(--loop-edge) before:bg-(--accent-tint) after:absolute after:inset-0 after:-z-1 after:rotate-12 after:rounded-[1.375rem] after:border after:border-(--loop-edge) after:bg-[linear-gradient(145deg,var(--surface),color-mix(in_srgb,var(--surface)_66%,var(--accent)))] after:shadow-(--soft-shadow)">
+        <span className="relative isolate grid aspect-square w-20 place-items-center text-(--accent-text) before:absolute before:inset-0 before:-z-1 before:translate-y-1.5 before:-rotate-15 before:rounded-xl before:border before:border-(--loop-edge) before:bg-(--surface-2) after:absolute after:inset-0 after:-z-1 after:rotate-12 after:rounded-xl after:border after:border-(--loop-edge) after:bg-(--surface)">
           <Repeat2 size={42} strokeWidth={1.5} />
         </span>
       </div>
