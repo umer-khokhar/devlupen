@@ -20,10 +20,9 @@ export function LessonDocument({
     <DocsPage
       toc={[{ title: "What you'll be able to do", url: "#lesson-outcomes", depth: 2 }, ...toc]}
       full={metadata.full}
-      slots={{ container: LessonReadingContainer }}
+      // slots={{ container: LessonReadingContainer }}
       tableOfContent={{
         header: <LessonCopy markdown={markdown} />,
-        list: { thumbBox: false },
         container: { className: "bg-transparent pt-16 pr-5 pl-4 [--color-fd-primary:var(--lesson-text-primary)]" },
       }}
       tableOfContentPopover={{ header: <LessonCopy markdown={markdown} /> }}

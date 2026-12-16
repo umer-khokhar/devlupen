@@ -5,8 +5,6 @@ import { DocsLayout, type DocsLayoutProps } from "fumadocs-ui/layouts/spacious";
 
 import { cn } from "@/lib/utils";
 
-const subscribe = () => () => {};
-
 
 
 // Keep Fumadocs' tree, active items, drawer, keyboard behavior, and TOC context.
