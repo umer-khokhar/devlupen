@@ -2,7 +2,6 @@ import type { ReactNode } from "react";
 import type { TOCItemType } from "fumadocs-core/toc";
 import { DocsBody, DocsDescription, DocsPage, DocsTitle } from "fumadocs-ui/layouts/spacious/page";
 import type { LessonMetadata } from "@/lib/validations/lesson";
-import { LessonReadingContainer } from "./lesson-layout";
 import { LessonCopy } from "./lesson-copy";
 
 export function LessonDocument({
