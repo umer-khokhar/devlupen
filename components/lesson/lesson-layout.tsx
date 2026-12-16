@@ -24,7 +24,7 @@ function LessonSearchTrigger({ className, ...props }: FullSearchTriggerProps) {
       {...props}
       aria-label="Search lessons"
       className={cn(
-        "h-9 w-full rounded-full border-border bg-surface px-3 text-sm text-text-secondary hover:bg-surface-secondary hover:text-text-primary [&_kbd]:border-0 [&_kbd]:bg-transparent [&_kbd]:px-0.5 [&_kbd]:text-xs",
+        "h-9 w-full rounded-lg border-border bg-surface px-3 text-sm text-text-secondary hover:bg-surface-secondary hover:text-text-primary [&_kbd]:border-0 [&_kbd]:bg-transparent [&_kbd]:px-0.5 [&_kbd]:text-xs",
         className,
       )}
     />
@@ -64,7 +64,7 @@ function LessonHeader() {
     <header className="sticky top-0 z-40 flex h-14 min-w-0 items-center justify-between gap-4 bg-(--lesson-shell) px-4 [grid-area:header]">
       <div className="flex min-w-0 items-center gap-3">
         <SidebarTrigger className="grid size-9 shrink-0 place-items-center rounded-md text-text-secondary hover:bg-surface-secondary md:hidden">
-          <PanelLeft aria-hidden="true" className="size-4" />
+          <PanelLeft aria-hidden="true" className="size-12" />
           <span className="sr-only">Lessons</span>
         </SidebarTrigger>
         <Link href="/" aria-label="Devlupen home" className="inline-flex min-h-9 shrink-0 items-center rounded-md">
@@ -120,9 +120,9 @@ export function LessonLayout({ tree, children }: { tree: DocsLayoutProps["tree"]
         navTitle: () => null,
         searchTrigger: { full: LessonSearchTrigger, sm: SearchTrigger },
       }}
-      themeSwitch={{ enabled: false }}
+      themeSwitch={{ enabled: true }}
       sidebar={{
-        collapsible: false,
+        collapsible: true,
         defaultOpenLevel: 2,
         banner: <div className="md:hidden"><LessonSearchTrigger /></div>,
       }}
